@@ -1,0 +1,23 @@
+[
+  {
+    "empId": 1,
+    "empName": "Alice",
+    "gender": "female",
+    "salary": 800.0,
+    "doj": "2024-12-03"
+  },
+  {
+    "empId": 2,
+    "empName": "Ben",
+    "gender": "male",
+    "salary": 900.0,
+    "doj": "2024-12-03"
+  },
+  {
+    "empId": 3,
+    "empName": "Chris",
+    "gender": "male",
+    "salary": 1000.0,
+    "doj": "2024-12-03"
+  }
+]
