@@ -1,7 +1,5 @@
 package day2;
 
-import java.time.LocalDate;
-
 public class Employee {
 
 	private int empId;
