@@ -92,11 +92,7 @@ public class StreamAPIDemo {
 		employees.stream()		
 		.filter(emp-> emp.getGender().equals("male"))
 		.map(Employee::getEmpName)
-		.forEach(str->System.out.println("Employee Name "+str));
-		
-		
-
-		
+		.forEach(str->System.out.println("Employee Name "+str));	
 	}
 	
 	public static boolean checkMale(Employee emp)
