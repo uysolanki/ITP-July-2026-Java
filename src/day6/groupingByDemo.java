@@ -44,15 +44,15 @@ public class groupingByDemo {
 		//Sales=4
 		
 		
-		//dept with the max emps
+		//dept name with the max emps
 		
 		
 		//count of yoj wise
-				//2010=3
-				//2102=4
+		//2010=3
+		//2102=4
 				
 				
-		//year with the max emps joined
+		//year with the max emps joined   ->2015
 	} 
 
 }
