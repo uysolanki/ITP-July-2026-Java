@@ -1,4 +1,4 @@
-package day8;
+package day7;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
