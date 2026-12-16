@@ -29,8 +29,6 @@ public static void main(String[] args) {
 		if(rows.length>0)
 		System.out.println(rows.length +" records Inserted");
 		
-		st.close();
-		connection.close();
 		}
 		catch(Exception e1) {
 			e1.printStackTrace();
@@ -61,8 +59,6 @@ public static void main(String[] args) {
 		if(rows.length>0)
 		System.out.println(rows.length +" records Inserted");
 		
-		st.close();
-		connection.close();
 		}
 		catch(Exception e1) {
 			e1.printStackTrace();
