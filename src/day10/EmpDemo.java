@@ -18,6 +18,7 @@ public class EmpDemo {
 		Employee e3= (Employee) e1.clone();
 		System.out.println(e3);
 		System.out.println(e1==e3);
+		
 	}
 
 }

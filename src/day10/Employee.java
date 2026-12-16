@@ -68,4 +68,10 @@ public class Employee implements Cloneable{
 	protected Object clone() throws CloneNotSupportedException {
 		return super.clone();
 	}
+	
+	@Override
+	protected void finalize() throws Throwable {
+		// TODO Auto-generated method stub
+		super.finalize();
+	}
 }
