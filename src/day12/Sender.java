@@ -22,3 +22,4 @@ public class Sender {
 		
 	}
 }
+//long serialVersionUID = 777

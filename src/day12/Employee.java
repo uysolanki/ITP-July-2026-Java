@@ -7,8 +7,10 @@ public class Employee implements Serializable {
 	private int empId;
 	private String empName;
 	private double salary;
-	
-	
+	private int temp;
+	int x;
+	int y;
+	private static final long serialVersionUID=18L;
 	public Employee() {}
 
 
@@ -55,7 +57,13 @@ public class Employee implements Serializable {
 		return "Employee [empId=" + empId + ", empName=" + empName + ", salary=" + salary + "]";
 	}
 	
-	
+	public void test()
+	{
+		
+	}
 	
 	
 }
+
+//long serialVersionUID = 777
+//long serialVersionUID = 7685
